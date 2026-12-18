@@ -66,7 +66,7 @@
         "원룸 인테리어"
       ],
       "status": "approved",
-      "createdAt": "2026-12-16T03:14:25.741Z",
+      "createdAt": "2026-12-17T02:17:40.037Z",
       "quality": {
         "brandFit": 92,
         "clarity": 88,
@@ -120,7 +120,7 @@
         "브랜드 자산"
       ],
       "status": "scheduled",
-      "createdAt": "2026-12-16T15:14:25.741Z",
+      "createdAt": "2026-12-17T14:17:40.037Z",
       "quality": {
         "brandFit": 86,
         "clarity": 91,
@@ -168,21 +168,21 @@
       "id": "job_demo_01",
       "contentId": "cnt_demo_02",
       "channel": "instagram",
-      "publishAt": "2026-12-17T03:44:25.741Z",
+      "publishAt": "2026-12-18T02:47:40.037Z",
       "status": "scheduled",
       "attempts": 0,
       "maxAttempts": 3,
-      "createdAt": "2026-12-17T02:14:25.741Z"
+      "createdAt": "2026-12-18T01:17:40.037Z"
     },
     {
       "id": "job_demo_02",
       "contentId": "cnt_demo_02",
       "channel": "naver",
-      "publishAt": "2026-12-17T04:44:25.741Z",
+      "publishAt": "2026-12-18T03:47:40.037Z",
       "status": "scheduled",
       "attempts": 0,
       "maxAttempts": 1,
-      "createdAt": "2026-12-17T02:14:25.741Z"
+      "createdAt": "2026-12-18T01:17:40.037Z"
     }
   ],
   "events": [
@@ -190,13 +190,13 @@
       "id": "evt_01",
       "type": "report",
       "message": "지난 7일 성과 리포트가 준비되었습니다.",
-      "at": "2026-12-17T01:14:25.741Z"
+      "at": "2026-12-18T00:17:40.037Z"
     },
     {
       "id": "evt_02",
       "type": "learning",
       "message": "저장률이 높은 콘텐츠는 체크리스트형 제목을 사용했습니다.",
-      "at": "2026-12-17T00:14:25.741Z"
+      "at": "2026-12-17T23:17:40.037Z"
     }
   ],
   "metrics": {
